@@ -9,7 +9,7 @@
 - Module: IT3040 – IT Project Management (ITPM)
 - Assignment: 01
 - Option Selected: Option 1 – Singlish to Sinhala
-- Git hub link - https://github.com/sashi-ravi/IT23139862_ITPM_ASSINGMENT1.git
+- Git hub link - https://github.com/sashi-ravi/ITPM.git
 
 ### Project Objective
 
